@@ -6,3 +6,5 @@
 14/10/24 : [Compte rendu n°3.pdf](https://github.com/user-attachments/files/17368342/Compte.rendu.14.octobre.pdf)
 
 25/10/24 : [Compte rendu n°4.pdf](https://github.com/user-attachments/files/17780520/Compte.rendu.25.octobre-1.pdf)
+
+13/01/25 : [Compte rendu n°5.pdf](https://github.com/user-attachments/files/18399370/CR_5_dev.pdf)
